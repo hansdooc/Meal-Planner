@@ -1,4 +1,3 @@
-import ClientComponent from "@/components/ClientComponent";
 import MealPlanner from "@/components/MealForm";
 
 export default function Home() {
