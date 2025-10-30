@@ -1,7 +1,6 @@
 "use client";
 
 import { addMealToDay, fetchMealPlans, MealPlan, removeMealFromDay } from "@/actions/auth";
-import { createClient } from "@/utils/supabase/client";
 import { useState, useEffect } from "react";
 
 const daysOfWeek = [

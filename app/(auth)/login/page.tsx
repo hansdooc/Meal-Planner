@@ -1,5 +1,4 @@
 import LoginForm from "@/components/LoginForm";
-import LoginGithub from "@/components/LoginGithub";
 import Link from "next/link";
 
 export default function LoginPage() {
